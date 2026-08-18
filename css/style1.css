@@ -1,0 +1,30 @@
+body{
+    background-color: aquamarine;
+}
+h1{
+    background-color: rgb(114, 138, 244);
+    color: red;
+}
+p{
+    background-color: yellow;
+    color: orangered;
+}
+img{
+    height: 100px;
+    width: 100px;
+}
+.medio{
+    background-color:yellow;
+    color: rgb(0, 0, 0);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.primero{
+    background-color: red;
+    color: black;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif ;
+}
+.tercero{
+    background-color: green;
+    color: black;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
